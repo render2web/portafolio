@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional</title>
+    <!-- Vinculamos el archivo CSS -->
+     <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <!-- Encabezado general del sitio -->
+      <nav>
+        <!--Enlaces internos-->
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- Contenedor principal -->
+     <main>
+        <!-- Las secciones se crearán en las siguientes lecciones -->
+        <!-- SECCIÓN INICIO / HERO PRINCIPAL -->
+         <section id="inicio">
+            <div class="hero-contenedor">
+                <!--Columna izquierd: texto-->
+                <div class="hero-texto">
+                    <h1>Hola, soy Juan Pérez</h1>
+                    <h2>Desarrollador Web Frontend</h2>
+                    <p>
+                        Especializado en crear sitios rápidos, modernos y funcionales. 
+                Apasionado por el código limpio y el diseño responsivo.
+                    </p>
+                </div>
+
+                <div class="hero-imagen">
+                    <img src="https://picsum.photos/900/600?random=1" alt="Imagen Encabezado">
+                </div>
+
+            </div>
+         </section>
+
+         <!-- SECCIÓN SOBRE MÍ -->
+          <section id="sobre-mi">
+            <div class="sobre-contenedor">
+                <!-- Columna izquierda: imagen opcional -->
+                <div class="sobre-imagen">
+                    <img src="https://picsum.photos/900/600?random=2" alt="Foto del autor">
+                </div>
+                <!-- Columna derecha: texto descriptivo -->
+                 <div class="sobre-texto">
+                    <h2>Sobre Mí</h2>
+                    <p>
+                        Soy un desarrollador web con experiencia en HTML, CSS, JavaScript y 
+                herramientas modernas de frontend. Mi enfoque siempre ha sido crear 
+                sitios claros, eficientes y fáciles de mantener.
+                    </p>
+                    <p>
+                          Me gusta trabajar con buenas prácticas, diseño limpio y metodologías 
+                tradicionales que facilitan la escalabilidad de los proyectos.
+                    </p>
+
+                    <h3>Habilidades:</h3>
+                    <ul>
+                        <li>Desarrollo Frontend moderno</li>
+                        <li>Maquetación profesional con Flexbox</li>
+                        <li>Buenas prácticas y código limpio</li>
+                        <li>Responsive Design clásico</li>
+                    </ul>
+                 </div>
+            </div>
+          </section>
+
+          <!-- SECCIÓN PROYECTOS -->
+           <section id="proyectos">
+            <div class="proyectos-contenedor">
+                <h2>Proyectos</h2>
+                <!-- Contenedor del grid -->
+                 <div class="proyectos-grid">
+                    <!--Tarjeta 1-->
+                    <div class="proyecto-tarjeta">
+                        <h3>Proyecto 1</h3>
+                        <p>Sitio web corporativo creado con HTML, CSS y Flexbox.</p>
+                        <a href="#" target="_blank">Ver Proyectos</a>
+                    </div>
+                    <!--Tarjeta 2-->
+                    <div class="proyecto-tarjeta">
+                        <h3>Proyecto 2</h3>
+                        <p>Landing Page moderna enfocada en conversión.</p>
+                        <a href="#" target="_blank">Ver Proyectos</a>
+                    </div>
+                    <!--Tarjeta 3-->
+                    <div class="proyecto-tarjeta">
+                        <h3>Proyecto 3</h3>
+                        <p>Portafolio minimalista construido desde cero</p>
+                        <a href="#" target="_blank">Ver Proyectos</a>
+                    </div>
+                 </div>
+            </div>
+           </section>
+
+           <!-- SECCIÓN CONTACTO -->
+            <section id="contacto">
+                <div class="contacto-contenedor">
+                    <h2>Contacto</h2>
+                    <p>Si deseas comunicarte conmigo, completa el formulario y te responderé lo antes posible.</p>
+
+                     <!-- Formulario -->
+                      <form class="contacto-formulario">
+                         <!-- Campo Nombre -->
+                          <div class="campo-form">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" placeholder="Tu nombre">
+                          </div>
+
+                          <!-- Campo Correo -->
+                          <div class="campo-form">
+                            <label for="correo">Correo</label>
+                            <input type="email" id="correo" placeholder="tu@email.com">
+                          </div>
+
+                           <!-- Campo Mensaje -->
+                          <div class="campo-form">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+                          </div>
+
+                           <!-- Botón de Enviar -->
+                            <button type="submit">Contactar</button>
+                      </form>
+                </div>
+            </section>
+
+     </main>
+
+     <!-- Pie de página tradicional -->
+      <footer>
+        <div class="footer-contenedor">
+            <!--Columna izquierda: derechos-->
+            <div class="footer-derechos">
+                <p>&copy; 2025 Mi Portafolio Profesional. Todos los derechos reservados.</p>
+            </div>
+
+             <!-- Columna central: enlaces -->
+              <nav class="footer-enlaces">
+                <a href="#inicio">Inicio</a>
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto">Contacto</a>
+              </nav>
+
+              <!-- Columna derecha: redes sociales -->
+               <div class="footer-redes">
+                <a href="#" target="_blank">LinkedIn</a>
+                <a href="#" target="_blank">GitHub</a>
+                <a href="#" target="_blank">X</a>
+               </div>
+        </div>
+      </footer>
+</body>
+</html>
